@@ -1,0 +1,23 @@
+# Build directories
+build/
+
+# Generated files
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.cmake
+
+# Executables and object files
+*.o
+*.obj
+*.exe
+*.out
+
+# Program output
+output.txt
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
